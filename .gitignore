@@ -1,0 +1,17 @@
+# Ignore all files
+*
+
+# Unignore all directories so Git can traverse them
+!*/
+
+# Unignore files with extensions (or list specific ones like !*.py, !*.md)
+!*.*
+
+# Still ignore specific binary extensions
+*.exe
+*.bin
+*.o
+*.so
+
+# vscode
+.vscode/
