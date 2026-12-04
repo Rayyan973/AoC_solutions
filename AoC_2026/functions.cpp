@@ -13,7 +13,8 @@ vector<vector<char>> read(const string& filename) {
     vector<vector<char>> ans;
     
     while(getline(file, line)) {
-        ans.emplace_back(line.begin(), line.end());
+        if(!line.empty() && line.back() == '\r') line.pop_back();
+        if(!line.empty()) ans.emplace_back(line.begin(), line.end());
     }
 
     file.close();
